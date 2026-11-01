@@ -10,8 +10,6 @@
 
 <br/>
 
-[About Me](#-about-me) · [Tech Stack](#-tech-stack) · [Projects](#-featured-projects) · [Connect](#-connect)
-
 </div>
 
 ---
