@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=1B2623&height=180&section=header&text=Van's&fontSize=55&fontColor=E8E2D6&fontAlignY=45&desc=INFORMATICS%20STUDENT%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=12&descAlignY=70&descColor=C6B8A5" width="100%" />
