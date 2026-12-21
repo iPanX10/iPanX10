@@ -32,10 +32,6 @@ user:
     - Lab Instructor @ Laboratorium Manajemen Lanjut
   focus: [Backend, Software Engineering, Collaborative Development]
 
-current_mission:
-  building: CORE  # computer hardware e-commerce
-  collaborating: AI Study
-
 protocol: learn -> experiment -> improve -> repeat
 ```
 
