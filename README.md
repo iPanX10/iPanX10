@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:7B2FF7,100:00F0FF&height=230&section=header&text=VAN'S&fontSize=82&fontColor=FFFFFF&fontAlignY=36&desc=AUDHRIL%20DWI%20VAN%20%2F%2F%20BACKEND%20%26%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="VAN'S header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=230&section=header&text=VANS&fontSize=80" width="100%" alt="VAN'S header" />
 
 <a href="https://github.com/iPanX10">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+Initializing+developer+profile...;%3E+Informatics+Student+%40+Gunadarma;%3E+Backend+%7C+Software+Engineering;%3E+Currently+building%3A+CORE;%3E+Learn+quietly%2C+build+consistently." alt="Typing animation" />
