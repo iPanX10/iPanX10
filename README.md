@@ -1,109 +1,150 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1B2623&height=180&section=header&text=Van's&fontSize=55&fontColor=E8E2D6&fontAlignY=45&desc=INFORMATICS%20STUDENT%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=12&descAlignY=70&descColor=C6B8A5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:7B2FF7,100:00F0FF&height=230&section=header&text=VAN'S&fontSize=82&fontColor=FFFFFF&fontAlignY=36&desc=AUDHRIL%20DWI%20VAN%20%2F%2F%20BACKEND%20%26%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="VAN'S header" />
+
+<a href="https://github.com/iPanX10">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+Initializing+developer+profile...;%3E+Informatics+Student+%40+Gunadarma;%3E+Backend+%7C+Software+Engineering;%3E+Currently+building%3A+CORE;%3E+Learn+quietly%2C+build+consistently." alt="Typing animation" />
+</a>
 
 <br/>
 
-*静かに学び、着実に創る。*  
-*Learn quietly, build consistently.*
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00F0FF?style=for-the-badge&labelColor=0D0221" alt="Status" />
+<img src="https://img.shields.io/badge/MODE-BUILDING-7B2FF7?style=for-the-badge&labelColor=0D0221" alt="Mode" />
+<img src="https://img.shields.io/badge/BASE-INDONESIA-FF2A6D?style=for-the-badge&labelColor=0D0221" alt="Base" />
+<img src="https://komarev.com/ghpvc/?username=iPanX10&style=for-the-badge&color=00B8C4&label=VISITORS" alt="Visitor count" />
 
-<br/>
+<br/><br/>
+
+*静かに学び、着実に創る。*
 
 </div>
 
 ---
 
-##  About Me
+## `> whoami`
 
-Hello! I'm **Audhril Dwi Van**, an Informatics student at **Gunadarma University**, Indonesia.
+```yaml
+user:
+  name: Audhril Dwi Van
+  alias: Van
+  role:
+    - Informatics Student @ Gunadarma University
+    - Lab Instructor @ Laboratorium Manajemen Lanjut
+  focus: [Backend, Software Engineering, Collaborative Development]
 
-I'm interested in software development, backend engineering, and collaborative development. I enjoy learning new technologies and applying them to practical projects.
+current_mission:
+  building: CORE  # computer hardware e-commerce
+  collaborating: AI Study
 
-- 🎓 Informatics student at Gunadarma University
-- 💻 Interested in backend development and software engineering
-- 🛠️ Currently developing **CORE**, an e-commerce application for computer hardware
-- 🤝 Participating in collaborative software development through **AI Study**
-- 🌱 Always learning, experimenting, and improving my development workflow
-
----
-
-## Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,go,js" alt="Programming languages" />
-</p>
-
-### Frameworks & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=laravel,flask,django,fastapi,nestjs,html,css,bootstrap,mysql,git,github,vscode" alt="Frameworks and tools" />
-</p>
+protocol: learn -> experiment -> improve -> repeat
+```
 
 ---
 
-## Featured Projects
-
-### 01 — CORE
-
-**Computer Hardware E-commerce**
-
-A web application for selling computer hardware, including RAM, CPUs, graphics cards, and motherboards.
-
-- Product catalog and category filtering
-- Shopping cart and checkout workflow
-- Pickup and delivery options
-- Simulated payment methods
-- Order management and administration
-
-**Technologies:** Laravel · PHP · Blade · Bootstrap 5 · MySQL · Filament
-
-> A practical project focused on implementing e-commerce workflows and application features.
-
-### 02 — AI Study
-
-**Collaborative AI Project**
-
-A collaborative development project related to artificial intelligence, with an emphasis on working through Git and GitHub.
-
-- Collaborative development workflow
-- Branch-based development and pull requests
-- Version control and code collaboration
-
-> Project details and technologies can be expanded as development progresses.
-
----
-
-## Development Philosophy
+## `> load --tech-stack`
 
 <div align="center">
 
-> 継続は力なり  
-> *Consistency is strength.*
+**LANGUAGES**
 
-I believe good software is built through continuous learning, thoughtful implementation, clear documentation, and collaboration.
+<img src="https://skillicons.dev/icons?i=python,php,go,js,html,css&theme=dark" alt="Languages" />
+
+**FRAMEWORKS**
+
+<img src="https://skillicons.dev/icons?i=laravel,flask,django,fastapi,nestjs,bootstrap&theme=dark" alt="Frameworks" />
+
+**DATA & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Data and tools" />
 
 </div>
 
 ---
 
+## `> ls ./projects`
 
-## Connect
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ CORE
+**Computer Hardware E-commerce**
+
+A web store for RAM, CPUs, graphics cards and motherboards.
+
+- Product catalog and category filters
+- Cart and checkout flow
+- Pickup and delivery options
+- Simulated payments
+- Order management and admin panel
+
+`Laravel` `PHP` `Blade` `Bootstrap 5` `MySQL` `Filament`
+
+<img src="https://img.shields.io/badge/STATE-IN%20DEVELOPMENT-00F0FF?style=flat-square&labelColor=0D0221" alt="In development" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI STUDY
+**Collaborative AI Project**
+
+A team project around artificial intelligence, built the Git and GitHub way.
+
+- Collaborative development workflow
+- Branches and pull requests
+- Version control and code collaboration
+
+`Git` `GitHub` `AI`
+
+<img src="https://img.shields.io/badge/STATE-COLLABORATING-7B2FF7?style=flat-square&labelColor=0D0221" alt="Collaborating" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> system --stats`
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iPanX10&theme=radical" width="98%" alt="Profile summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iPanX10&theme=radical" width="49%" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iPanX10&theme=radical" width="49%" alt="GitHub stats" />
+
+<img src="https://streak-stats.demolab.com?user=iPanX10&theme=radical&hide_border=true" width="70%" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iPanX10&bg_color=0D0221&color=00F0FF&line=7B2FF7&point=FF2A6D&area=true&hide_border=true" width="98%" alt="Activity graph" />
+
+</div>
+
+<!--
+SNAKE ANIMATION
+Remove this comment wrapper after the snake workflow has run successfully once.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/iPanX10/iPanX10/output/github-snake-dark.svg" width="98%" alt="Contribution snake" />
+</div>
+-->
+
+---
+
+## `> connect --me`
 
 <div align="center">
 
 <a href="https://github.com/iPanX10">
-  <img src="https://img.shields.io/badge/GitHub-1B2623?style=for-the-badge&logo=github&logoColor=E8E2D6" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-0D0221?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
 </a>
 <a href="https://www.instagram.com/dwi_van/">
-  <img src="https://img.shields.io/badge/Instagram-B76E79?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/INSTAGRAM-FF2A6D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 
 <br/><br/>
 
-<sub>静かな努力、確かな成長。</sub>
+> 継続は力なり — *Consistency is strength.*
 
-<sub>Quiet effort. Steady growth.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7B2FF7,100:0D0221&height=130&section=footer&text=Quiet%20effort.%20Steady%20growth.&fontSize=22&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="Footer" />
 
 </div>
