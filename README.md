@@ -110,7 +110,6 @@ A team project around artificial intelligence, built the Git and GitHub way.
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iPanX10&theme=radical" width="49%" alt="GitHub stats" />
 
 <img src="https://streak-stats.demolab.com?user=iPanX10&theme=radical&hide_border=true" width="70%" alt="Contribution streak" />
-/>
 
 </div>
 
