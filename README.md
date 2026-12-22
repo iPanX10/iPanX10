@@ -114,8 +114,6 @@ A team project around artificial intelligence, built the Git and GitHub way.
 
 <img src="https://streak-stats.demolab.com?user=iPanX10&theme=radical&hide_border=true" width="70%" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iPanX10&bg_color=0D0221&color=00F0FF&line=7B2FF7&point=FF2A6D&area=true&hide_border=true" width="98%" alt="Activity graph" />
-
 </div>
 
 <div align="center">
