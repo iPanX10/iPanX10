@@ -135,7 +135,6 @@ A team project around artificial intelligence, built the Git and GitHub way.
 <a href="https://www.instagram.com/dwi_van/">
   <img src="https://img.shields.io/badge/INSTAGRAM-FF2A6D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
-
 <br/><br/>
 
 > 継続は力なり — *Consistency is strength.*
