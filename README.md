@@ -25,10 +25,10 @@
 ```yaml
 user:
   name: Audhril Dwi Van
-  alias: Van
+  alias: iPanX10
   role:
-    - Informatics Student @ Gunadarma University
-    - Lab Instructor @ Laboratorium Manajemen Lanjut
+    - Informatics Student @Gunadarma University
+    - Lab Instructor @Laboratorium Manajemen Lanjut
   focus: [Backend, Software Engineering, Collaborative Development]
 
 current_mission:
