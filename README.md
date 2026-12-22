@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=230&section=header&text=VAN'S&fontSize=80" width="100%" alt="VAN'S header" />
+<img src="./header.svg" width="100%" alt="VAN'S header" />
 
 <a href="https://github.com/iPanX10">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+Initializing+developer+profile...;%3E+Informatics+Student+%40+Gunadarma;%3E+Backend+%7C+Software+Engineering;%3E+Learn+quietly%2C+build+consistently." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+Initializing+developer+profile...;%3E+Informatics+Student+%40+Gunadarma;%3E+Backend+%7C+Software+Engineering;%3E+Currently+building%3A+CORE;%3E+Learn+quietly%2C+build+consistently." alt="Typing animation" />
 </a>
 
 <br/>
@@ -26,11 +26,15 @@
 ```yaml
 user:
   name: Audhril Dwi Van
-  alias: iPanX10
+  alias: Van
   role:
     - Informatics Student @ Gunadarma University
     - Lab Instructor @ Laboratorium Manajemen Lanjut
   focus: [Backend, Software Engineering, Collaborative Development]
+
+current_mission:
+  building: CORE  # computer hardware e-commerce
+  collaborating: AI Study
 
 protocol: learn -> experiment -> improve -> repeat
 ```
@@ -111,16 +115,13 @@ A team project around artificial intelligence, built the Git and GitHub way.
 
 <img src="https://streak-stats.demolab.com?user=iPanX10&theme=radical&hide_border=true" width="70%" alt="Contribution streak" />
 
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iPanX10&bg_color=0D0221&color=00F0FF&line=7B2FF7&point=FF2A6D&area=true&hide_border=true" width="98%" alt="Activity graph" />
 
-<!--
-SNAKE ANIMATION
-Remove this comment wrapper after the snake workflow has run successfully once.
+</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/iPanX10/iPanX10/output/github-snake-dark.svg" width="98%" alt="Contribution snake" />
 </div>
--->
 
 ---
 
@@ -139,6 +140,6 @@ Remove this comment wrapper after the snake workflow has run successfully once.
 
 > 継続は力なり — *Consistency is strength.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7B2FF7,100:0D0221&height=130&section=footer&text=Quiet%20effort.%20Steady%20growth.&fontSize=22&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="Footer" />
+<img src="./footer.svg" width="100%" alt="Footer" />
 
 </div>
