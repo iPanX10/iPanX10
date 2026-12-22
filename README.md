@@ -12,7 +12,6 @@
 <img src="https://img.shields.io/badge/MODE-BUILDING-7B2FF7?style=for-the-badge&labelColor=0D0221" alt="Mode" />
 <img src="https://img.shields.io/badge/BASE-INDONESIA-FF2A6D?style=for-the-badge&labelColor=0D0221" alt="Base" />
 <img src="https://komarev.com/ghpvc/?username=iPanX10&style=for-the-badge&color=00B8C4&label=VISITORS" alt="Visitor count" />
-
 <br/><br/>
 
 *静かに学び、着実に創る。*
